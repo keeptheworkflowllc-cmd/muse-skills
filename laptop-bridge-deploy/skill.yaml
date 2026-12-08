@@ -1,0 +1,5 @@
+name: laptop-bridge-deploy
+title: Laptop-bridge deploy workflow
+description: Deploy a finished program from the VM to the user's Windows laptop through the laptop-control bridge, with gates that stop a bad deploy before it runs.
+category: Building programs
+include_in_prompt: false
