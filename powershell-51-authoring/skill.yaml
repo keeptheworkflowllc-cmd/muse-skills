@@ -1,0 +1,5 @@
+name: powershell-51-authoring
+title: PowerShell 5.1 authoring and testing
+description: Write and test PowerShell 5.1 scripts for the user's laptop so they parse and run under 5.1, not just under PowerShell 7 on the VM.
+category: Building programs
+include_in_prompt: false
